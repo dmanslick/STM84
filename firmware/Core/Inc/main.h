@@ -49,6 +49,8 @@ extern "C" {
 
 /* USER CODE END EM */
 
+void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
+
 /* Exported functions prototypes ---------------------------------------------*/
 void Error_Handler(void);
 
@@ -57,9 +59,10 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define POWER_BUTTON_Pin GPIO_PIN_13
-#define POWER_BUTTON_GPIO_Port GPIOC
-#define POWER_BUTTON_EXTI_IRQn EXTI13_IRQn
+#define PGOOD_Pin GPIO_PIN_0
+#define PGOOD_GPIO_Port GPIOH
+#define CHG_Pin GPIO_PIN_1
+#define CHG_GPIO_Port GPIOH
 #define FLASH_CS_Pin GPIO_PIN_0
 #define FLASH_CS_GPIO_Port GPIOC
 #define FLASH_MOSI_Pin GPIO_PIN_1
@@ -70,6 +73,10 @@ void Error_Handler(void);
 #define BATTERY_SENSE_GPIO_Port GPIOA
 #define DISPLAY_SCK_Pin GPIO_PIN_1
 #define DISPLAY_SCK_GPIO_Port GPIOA
+#define BQ24072_EN1_Pin GPIO_PIN_4
+#define BQ24072_EN1_GPIO_Port GPIOA
+#define BQ24072_EN2_Pin GPIO_PIN_5
+#define BQ24072_EN2_GPIO_Port GPIOA
 #define DISPLAY_MISO_Pin GPIO_PIN_6
 #define DISPLAY_MISO_GPIO_Port GPIOA
 #define DISPLAY_MOSI_Pin GPIO_PIN_7
@@ -103,6 +110,9 @@ void Error_Handler(void);
 #define COL_7_GPIO_Port GPIOC
 #define COL_8_Pin GPIO_PIN_9
 #define COL_8_GPIO_Port GPIOC
+#define USB_VBUS_SENSE_Pin GPIO_PIN_9
+#define USB_VBUS_SENSE_GPIO_Port GPIOA
+#define USB_VBUS_SENSE_EXTI_IRQn EXTI9_IRQn
 #define ROW_1_Pin GPIO_PIN_15
 #define ROW_1_GPIO_Port GPIOA
 #define ROW_2_Pin GPIO_PIN_10
