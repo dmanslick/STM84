@@ -1,0 +1,3 @@
+[submodule "firmware/Middlewares/ST/STM32_USB_Device_Library"]
+	path = firmware/Middlewares/ST/STM32_USB_Device_Library
+	url = https://github.com/STMicroelectronics/stm32-mw-usb-device.git
