@@ -1,5 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "TCA8418") (type "KiCad") (uri "${KIPRJMOD}/libraries/2026-10-28_16-10-49.kicad_sym") (options "") (descr ""))
 	(lib (name "S25FL512SAGMFIG11") (type "KiCad") (uri "${KIPRJMOD}/libraries/S25FL512SAGMFIG11.kicad_sym") (options "") (descr ""))
 )

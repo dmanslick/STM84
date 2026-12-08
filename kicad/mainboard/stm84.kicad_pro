@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -520,8 +517,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -665,7 +662,7 @@
         "uuid": "5270a167-f1aa-49c0-aea3-a563fa397dfa"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-49,C1-20,D1-56,IC1,J1-9,P1,R1-13,SW1-56,TH1,U1-5,Y1",
+    "used_designators": "IC1,J1-9,#FLG1-3,R1-13,#PWR1-49,D1-56,C1-20,P1,SW1-56,TH1,U1-5,Y1",
     "variants": []
   },
   "sheets": [
