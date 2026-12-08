@@ -16516,7 +16516,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_FFC-FPC:Amphenol_F32R-1A7x1-11040_1x40-1MP_P0.5mm_Horizontal"
+		(property "Footprint" "Connector_FFC-FPC:Amphenol_F32R-1A7x1-11016_1x16-1MP_P0.5mm_Horizontal"
 			(at 69.85 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -16718,7 +16718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_FFC-FPC:Amphenol_F32R-1A7x1-11016_1x16-1MP_P0.5mm_Horizontal"
+		(property "Footprint" "Connector_FFC-FPC:Amphenol_F32R-1A7x1-11040_1x40-1MP_P0.5mm_Horizontal"
 			(at 26.67 111.76 0)
 			(hide yes)
 			(show_name no)
