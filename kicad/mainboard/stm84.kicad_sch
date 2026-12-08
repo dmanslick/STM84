@@ -415,7 +415,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -434,7 +434,7 @@
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+			(property "Value" "USB_C_Receptacle_USB2.0_16P"
 				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -466,7 +466,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -499,7 +499,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -588,8 +588,30 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -12.446)
+					(end 9.144 -12.954)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -790,7 +812,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -874,6 +896,24 @@
 						)
 					)
 					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1004,6 +1044,24 @@
 						)
 					)
 					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7720,6 +7778,10 @@
 		(uuid "4ecfb9e0-f14d-4171-b99a-42cb5b492e94")
 	)
 	(no_connect
+		(at 250.19 55.88)
+		(uuid "502f9a5d-050a-4fce-8f09-e926232a0b47")
+	)
+	(no_connect
 		(at 80.01 165.1)
 		(uuid "51dd3f0d-a7c5-4fb0-92de-e17b56982a58")
 	)
@@ -7738,10 +7800,6 @@
 	(no_connect
 		(at 80.01 177.8)
 		(uuid "5f4d66c7-30ba-4ec4-8106-41eeb18fb529")
-	)
-	(no_connect
-		(at 154.94 76.2)
-		(uuid "687a9034-35e6-40a3-8d13-d21affce97a1")
 	)
 	(no_connect
 		(at 80.01 170.18)
@@ -7774,10 +7832,6 @@
 	(no_connect
 		(at 119.38 109.22)
 		(uuid "83ecb4ca-614e-4be9-951c-c6bfcde1f631")
-	)
-	(no_connect
-		(at 154.94 81.28)
-		(uuid "8cbed427-6b8d-4f9d-8554-64733574da5d")
 	)
 	(no_connect
 		(at 31.75 71.12)
@@ -7862,6 +7916,10 @@
 	(no_connect
 		(at 31.75 63.5)
 		(uuid "f989a2f2-e5de-4a1c-8004-019d923659d9")
+	)
+	(no_connect
+		(at 250.19 53.34)
+		(uuid "fbbc8356-0a88-446a-bc82-c56218e38a5d")
 	)
 	(no_connect
 		(at 31.75 124.46)
@@ -8026,16 +8084,6 @@
 			(type default)
 		)
 		(uuid "10d73991-ab99-495c-9153-455e704833bb")
-	)
-	(wire
-		(pts
-			(xy 99.06 66.04) (xy 99.06 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1449d0e4-4bb9-443c-a041-2fca0c4e0a1d")
 	)
 	(wire
 		(pts
@@ -8369,16 +8417,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 120.65) (xy 111.76 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d51c798-c583-438e-9751-62ca52a8b04d")
-	)
-	(wire
-		(pts
 			(xy 139.7 48.26) (xy 139.7 43.18)
 		)
 		(stroke
@@ -8616,16 +8654,6 @@
 			(type default)
 		)
 		(uuid "910ec800-c520-42c6-8fdf-49b706eda713")
-	)
-	(wire
-		(pts
-			(xy 139.7 142.24) (xy 139.7 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9129e7b0-308a-49ee-ace8-60e9101df5d4")
 	)
 	(wire
 		(pts
@@ -8876,16 +8904,6 @@
 			(type default)
 		)
 		(uuid "b953f022-f05c-452f-8367-cf49aac8fe7d")
-	)
-	(wire
-		(pts
-			(xy 137.16 142.24) (xy 137.16 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc9a996b-3e8c-4604-968e-01b94ec48333")
 	)
 	(wire
 		(pts
@@ -9823,7 +9841,7 @@
 	)
 	(global_label "COL_5"
 		(shape input)
-		(at 74.93 90.17 0)
+		(at 74.93 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9833,31 +9851,7 @@
 		)
 		(uuid "019847e7-56c6-4ee3-a8d4-45a150b7e1b7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "COL_2"
-		(shape input)
-		(at 154.94 132.08 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "052cd2bb-26f6-4320-8fd0-2ff43c155907")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.7309 132.08 0)
+			(at 83.7209 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9893,9 +9887,9 @@
 			)
 		)
 	)
-	(global_label "ROW_1"
+	(global_label "ROW_3"
 		(shape input)
-		(at 154.94 93.98 0)
+		(at 154.94 132.08 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9903,9 +9897,9 @@
 			)
 			(justify left)
 		)
-		(uuid "1246d0ae-c940-40b8-9998-c3a7d32e0e8d")
+		(uuid "16844264-b0da-4ed0-b68e-eb395547ccfc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.1542 93.98 0)
+			(at 164.1542 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9917,81 +9911,9 @@
 			)
 		)
 	)
-	(global_label "COL_1"
+	(global_label "COL_4"
 		(shape input)
-		(at 74.93 80.01 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3e36f059-ac9e-4a8d-9701-1ad6d23849a1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "COL_3"
-		(shape input)
-		(at 154.94 129.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "54daef25-22e2-4e7b-b02c-570bcbbccce0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.7309 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "COL_1"
-		(shape input)
-		(at 154.94 134.62 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "60b04b10-ba24-492d-965a-04f6158fa0e6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.7309 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ROW_5"
-		(shape input)
-		(at 119.38 71.12 180)
+		(at 119.38 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9999,9 +9921,9 @@
 			)
 			(justify right)
 		)
-		(uuid "682e35ad-b410-4747-bf42-b11248642a4f")
+		(uuid "2cab60f1-4251-4508-89af-aba82c202f50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.1658 71.12 0)
+			(at 110.5891 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10013,9 +9935,9 @@
 			)
 		)
 	)
-	(global_label "ROW_4"
+	(global_label "COL_3"
 		(shape input)
-		(at 119.38 106.68 180)
+		(at 119.38 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10023,9 +9945,153 @@
 			)
 			(justify right)
 		)
-		(uuid "6acb4857-0b19-4f27-91d3-7c929e79b402")
+		(uuid "37798d0c-cb20-467e-ace6-572c24a21085")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.5942 106.68 0)
+			(at 110.5891 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ROW_1"
+		(shape input)
+		(at 154.94 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d3bcb7b-76ec-4850-9b9b-962d031e1a84")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.1542 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COL_1"
+		(shape input)
+		(at 74.93 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e36f059-ac9e-4a8d-9701-1ad6d23849a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.7209 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ROW_4"
+		(shape input)
+		(at 154.94 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52db3426-1dff-44bb-85ae-41f5e523d3d0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.1542 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ROW_10"
+		(shape input)
+		(at 74.93 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55c188ae-f7df-4aac-925d-8510d3a94b0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.3537 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ROW_8"
+		(shape input)
+		(at 74.93 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56c2cd0b-00eb-49cb-8599-99a5f64b15c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 84.1442 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ROW_6"
+		(shape input)
+		(at 119.38 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6db7e2a8-8b87-46a9-b9d2-dd3a9c667e44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.5942 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10039,7 +10105,7 @@
 	)
 	(global_label "COL_2"
 		(shape input)
-		(at 74.93 82.55 0)
+		(at 74.93 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10049,7 +10115,7 @@
 		)
 		(uuid "74f8cf97-6641-452d-a459-bd51e9026aff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 82.55 0)
+			(at 83.7209 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10061,7 +10127,7 @@
 			)
 		)
 	)
-	(global_label "COL_7"
+	(global_label "ROW_7"
 		(shape input)
 		(at 119.38 96.52 180)
 		(fields_autoplaced yes)
@@ -10071,9 +10137,9 @@
 			)
 			(justify right)
 		)
-		(uuid "8f0186c2-6dec-46c6-9c3d-08e68bfaa09c")
+		(uuid "7f5d47d4-1809-43a6-b2f2-e47b82a8f839")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.1709 96.52 0)
+			(at 128.5942 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10085,9 +10151,9 @@
 			)
 		)
 	)
-	(global_label "COL_7"
+	(global_label "ROW_2"
 		(shape input)
-		(at 74.93 95.25 0)
+		(at 154.94 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10095,9 +10161,9 @@
 			)
 			(justify left)
 		)
-		(uuid "902ba865-8f99-4a91-ad8f-20427c005602")
+		(uuid "84a9dd43-1a25-4af5-a90a-d5f5e94b4dfd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 95.25 0)
+			(at 164.1542 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10133,6 +10199,30 @@
 			)
 		)
 	)
+	(global_label "COL_2"
+		(shape input)
+		(at 119.38 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9ca15804-1279-46de-8bbe-e8b8f55a6ca5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.5891 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ROW_6"
 		(shape input)
 		(at 74.93 74.93 0)
@@ -10157,81 +10247,9 @@
 			)
 		)
 	)
-	(global_label "COL_5"
-		(shape input)
-		(at 119.38 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b027404d-7036-4700-b286-faec04179570")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.1709 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "COL_8"
-		(shape input)
-		(at 119.38 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b23de44c-cbe5-4a98-9eb8-052237e2d5b4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.1709 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ROW_2"
-		(shape input)
-		(at 119.38 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b695785f-10b6-42fe-9bdf-90139b83ef8a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.5942 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "COL_3"
 		(shape input)
-		(at 74.93 85.09 0)
+		(at 74.93 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10241,7 +10259,7 @@
 		)
 		(uuid "b9ac5409-cbb4-40d9-a143-b360ada35f74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 85.09 0)
+			(at 83.7209 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10277,9 +10295,9 @@
 			)
 		)
 	)
-	(global_label "COL_4"
+	(global_label "COL_1"
 		(shape input)
-		(at 74.93 87.63 0)
+		(at 154.94 93.98 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10287,9 +10305,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c3db01d0-9675-4ced-a9a2-a4f6d28e8d7a")
+		(uuid "c2111dae-6364-4aef-a262-4cfaf8c59af5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 87.63 0)
+			(at 163.7309 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10301,19 +10319,43 @@
 			)
 		)
 	)
-	(global_label "COL_6"
+	(global_label "COL_4"
 		(shape input)
-		(at 119.38 93.98 180)
+		(at 74.93 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "cb24ff19-41b4-44f2-aa32-da7311047ff1")
+		(uuid "c3db01d0-9675-4ced-a9a2-a4f6d28e8d7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.1709 93.98 0)
+			(at 83.7209 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ROW_9"
+		(shape input)
+		(at 154.94 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d648e44a-4983-4862-aed6-5486c30d2c50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.1542 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10349,19 +10391,19 @@
 			)
 		)
 	)
-	(global_label "COL_4"
+	(global_label "ROW_8"
 		(shape input)
-		(at 154.94 127 0)
+		(at 119.38 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "daac4e8c-ec8f-4b79-89b1-a51ec15006aa")
+		(uuid "d8c6d909-0f10-4f24-b306-7bcb8f2bd09b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.7309 127 0)
+			(at 110.1658 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10369,7 +10411,31 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COL_5"
+		(shape input)
+		(at 119.38 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "da20fc81-bfa5-465d-957f-b7965d1edb98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.5891 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -10397,57 +10463,9 @@
 			)
 		)
 	)
-	(global_label "COL_8"
+	(global_label "ROW_5"
 		(shape input)
-		(at 74.93 97.79 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e0c63679-efa6-465d-a5f1-0f37c614b4cd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ROW_7"
-		(shape input)
-		(at 154.94 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e3b69984-1f1f-4b6f-b08d-3d0ff8d9d364")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.1542 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ROW_3"
-		(shape input)
-		(at 119.38 104.14 180)
+		(at 119.38 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10455,9 +10473,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e71ca201-518c-4875-b7af-73d9927b2446")
+		(uuid "e97a1d15-c2f9-4d71-b3b4-6b3403da9b44")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.5942 104.14 0)
+			(at 128.5942 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10469,9 +10487,9 @@
 			)
 		)
 	)
-	(global_label "COL_6"
+	(global_label "ROW_9"
 		(shape input)
-		(at 74.93 92.71 0)
+		(at 74.93 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10479,9 +10497,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ec0387bb-697c-47bf-802d-429ca1f97900")
+		(uuid "ea643a79-89f1-43d0-918d-dd1c97bb9888")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.7209 92.71 0)
+			(at 84.1442 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10493,9 +10511,9 @@
 			)
 		)
 	)
-	(global_label "ROW_6"
+	(global_label "ROW_10"
 		(shape input)
-		(at 154.94 111.76 0)
+		(at 154.94 81.28 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10503,9 +10521,9 @@
 			)
 			(justify left)
 		)
-		(uuid "f679151e-05c2-4ee3-9497-1a6b378fd981")
+		(uuid "ed29b38f-db53-446a-b0e1-43601f6db557")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.1542 111.76 0)
+			(at 165.3637 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10891,7 +10909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 257.5052 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10973,7 +10991,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.5552 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11055,7 +11073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 181.864 60.706 90)
 			(hide yes)
 			(show_name no)
@@ -11216,7 +11234,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 28.2448 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11377,7 +11395,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 174.244 88.646 90)
 			(hide yes)
 			(show_name no)
@@ -11459,7 +11477,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 181.864 50.546 90)
 			(hide yes)
 			(show_name no)
@@ -11541,7 +11559,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 254.3048 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11623,7 +11641,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 94.2848 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11705,7 +11723,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 209.804 124.206 90)
 			(hide yes)
 			(show_name no)
@@ -11866,7 +11884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 110.1852 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11948,7 +11966,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94.234 45.466 90)
 			(hide yes)
 			(show_name no)
@@ -12499,7 +12517,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.674 176.276 90)
 			(hide yes)
 			(show_name no)
@@ -12581,7 +12599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.7252 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12663,7 +12681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 56.134 117.856 90)
 			(hide yes)
 			(show_name no)
@@ -12981,7 +12999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.4852 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13063,7 +13081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.216 122.174 90)
 			(hide yes)
 			(show_name no)
@@ -13145,7 +13163,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 98.044 70.866 90)
 			(hide yes)
 			(show_name no)
@@ -13525,7 +13543,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 174.244 78.486 90)
 			(hide yes)
 			(show_name no)
@@ -13607,7 +13625,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 122.8852 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14398,7 +14416,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 159.0548 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -15432,7 +15450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 84.7852 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -15512,7 +15530,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.64 147.0152 0)
 			(hide yes)
 			(show_name no)
@@ -15671,7 +15689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P1030X265-16N"
+		(property "Footprint" ""
 			(at 116.84 260.02 0)
 			(hide yes)
 			(show_name no)
@@ -15857,7 +15875,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 270.2052 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -15938,7 +15956,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.4152 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16020,7 +16038,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 47.244 98.806 90)
 			(hide yes)
 			(show_name no)
@@ -16100,7 +16118,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 266.954 29.464 90)
 			(hide yes)
 			(show_name no)
@@ -16261,7 +16279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 199.39 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -16699,7 +16717,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.26 156.5148 0)
 			(hide yes)
 			(show_name no)
@@ -16942,125 +16960,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
-		(at 234.95 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf9ec84e-1f52-4cba-b8e2-389c6f9fddfc")
-		(property "Reference" "J4"
-			(at 234.95 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_14P"
-			(at 234.95 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 238.76 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
-			(at 234.95 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A1"
-			(uuid "2eaca4ed-871f-44ee-b4b2-5623921f27de")
-		)
-		(pin "A4"
-			(uuid "90a3995c-f84d-40db-bb10-381bf6eff903")
-		)
-		(pin "A6"
-			(uuid "cd58709e-5f7c-4351-b6c6-11d4038295c1")
-		)
-		(pin "A12"
-			(uuid "81a1cd69-fd23-4f76-ac60-31260c0ca947")
-		)
-		(pin "SH"
-			(uuid "6d31dc57-8c7c-4d4c-8991-6f4bd8514bab")
-		)
-		(pin "B1"
-			(uuid "9c35321b-541b-4a88-a26f-60fde41dac90")
-		)
-		(pin "B6"
-			(uuid "5ec8ed57-c52d-40b5-a866-cd0fab18e510")
-		)
-		(pin "B12"
-			(uuid "bb357d21-547d-433d-b5fb-d01206835db1")
-		)
-		(pin "B5"
-			(uuid "a9db59d8-dd63-4a73-8e7e-0b540d6faa9c")
-		)
-		(pin "A9"
-			(uuid "dca01f4a-8b14-4b64-b41f-981bbdb756e6")
-		)
-		(pin "B9"
-			(uuid "55415847-1401-4f71-a2c4-c203e99d5cc7")
-		)
-		(pin "A7"
-			(uuid "c7728506-5f10-44d4-8e34-f6ab60a0648f")
-		)
-		(pin "B4"
-			(uuid "8ab2dbc2-1290-4cbd-b124-796ac0d62692")
-		)
-		(pin "B7"
-			(uuid "c5381be4-6f4d-4839-92a7-31cc143e69f5")
-		)
-		(pin "A5"
-			(uuid "5af600a0-4d72-456f-8307-a135d4a23284")
-		)
-		(instances
-			(project "stm84"
-				(path "/5270a167-f1aa-49c0-aea3-a563fa397dfa"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 203.2 125.73 0)
 		(unit 1)
@@ -17250,7 +17149,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 66.3448 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -17332,7 +17231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 50.4952 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17624,6 +17523,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 234.95 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7345853-3241-43b6-9691-40209fda61bd")
+		(property "Reference" "J4"
+			(at 234.95 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 234.95 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 234.95 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A9"
+			(uuid "ee4bb4f7-872e-4080-b5cc-8b81513cb118")
+		)
+		(pin "B6"
+			(uuid "e4f1cc1e-5b25-45e6-8f2f-f966c6f29ed0")
+		)
+		(pin "B8"
+			(uuid "823a602c-7cf0-4ca9-9924-bcd5ed0e4552")
+		)
+		(pin "A4"
+			(uuid "7c0e0aad-b4b4-4e50-8119-f7832f2db4be")
+		)
+		(pin "A5"
+			(uuid "a67bf468-b7d3-41cb-9a1a-7ea17b4186ca")
+		)
+		(pin "B12"
+			(uuid "44212f16-6c74-4023-92f1-959b59533d9c")
+		)
+		(pin "A8"
+			(uuid "331641a8-871a-4876-bdd6-950572254000")
+		)
+		(pin "B1"
+			(uuid "da13904c-8637-484c-8335-458d42aa0467")
+		)
+		(pin "A12"
+			(uuid "2dfda078-a32d-4995-923d-3a7a0a70be82")
+		)
+		(pin "A7"
+			(uuid "004bea7d-484f-4b98-a07f-5b47fc66dbe2")
+		)
+		(pin "A6"
+			(uuid "4693eb6c-0e2e-4810-80bb-1c6de75e3842")
+		)
+		(pin "B4"
+			(uuid "b3aa6b7a-a540-4b67-97c9-93c6d17aa4e4")
+		)
+		(pin "B7"
+			(uuid "226c454d-4d35-4453-b56e-cfe6b997d9d5")
+		)
+		(pin "A1"
+			(uuid "a7f74ecf-bcf3-4466-a492-055c7b315637")
+		)
+		(pin "SH"
+			(uuid "0baba1db-3bb2-4b01-8e83-1e8673f8bcb9")
+		)
+		(pin "B5"
+			(uuid "814624c0-9bbe-48df-993c-641866f27ae2")
+		)
+		(pin "B9"
+			(uuid "6ec7634b-08cb-4942-a716-eac329134d44")
+		)
+		(instances
+			(project "stm84"
+				(path "/5270a167-f1aa-49c0-aea3-a563fa397dfa"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 222.25 149.86 0)
 		(unit 1)
@@ -17734,7 +17758,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 266.954 39.624 90)
 			(hide yes)
 			(show_name no)
@@ -18398,7 +18422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 163.5252 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -18556,7 +18580,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 243.84 87.9348 0)
 			(hide yes)
 			(show_name no)
@@ -18638,7 +18662,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 221.2848 142.24 0)
 			(hide yes)
 			(show_name no)
