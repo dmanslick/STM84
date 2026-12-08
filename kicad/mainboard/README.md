@@ -1,3 +1,3 @@
-# STM84 KiCad
+# STM84 Mainboard
 
-Firmware for the the STM84 custom PCBs.
+KiCad stuff for the the STM84's Mainboard, containing the "brain" of the device.
