@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 2.7,
+          "height": 5.4,
+          "width": 5.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -678,7 +678,7 @@
         "uuid": "5270a167-f1aa-49c0-aea3-a563fa397dfa"
       }
     ],
-    "used_designators": "IC1,J1-9,#FLG1-3,R1-13,#PWR1-49,D1-56,C1-20,P1,SW1-56,TH1,U1-5,Y1",
+    "used_designators": "#FLG1-3,#PWR1-49,C1-20,D1-56,IC1,J1-9,P1,R1-13,SW1-56,TH1,U1-5,Y1",
     "variants": []
   },
   "sheets": [
